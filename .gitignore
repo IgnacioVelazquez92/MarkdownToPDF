@@ -1,0 +1,24 @@
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de IDE
+.vscode/
+.idea/
+
+# Salidas
+*.pdf
+
+# Playwright cache
+playwright/.cache/
